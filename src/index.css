@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Oswald', sans-serif;
+
+  --color-bronze: #cd7f32;
+  --color-bronze-dark: #8b5a2b;
+  --color-silver: #a8a9ad;
+  --color-silver-dark: #71706e;
+  --color-gold: #ffd700;
+  --color-gold-dark: #b8960c;
+  --color-elite: #a855f7;
+  --color-elite-dark: #7c3aed;
+  --color-legend: #ef4444;
+  --color-legend-dark: #dc2626;
+
+  --color-surface: #111827;
+  --color-surface-light: #1f2937;
+  --color-surface-lighter: #374151;
+  --color-pitch: #15803d;
+  --color-pitch-light: #22c55e;
+}
+
+body {
+  @apply bg-gray-950 text-gray-100 font-sans min-h-screen;
+}
+
+#root {
+  @apply min-h-screen;
+}

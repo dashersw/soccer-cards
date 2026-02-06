@@ -1,0 +1,3402 @@
+[
+  {
+    "id": "p001",
+    "name": "Ricardo Santos",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "ST",
+    "overall": 91,
+    "rarity": "legend",
+    "stats": {
+      "pace": 93,
+      "shooting": 95,
+      "passing": 82,
+      "defending": 38,
+      "dribbling": 90,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p002",
+    "name": "Antoine Lefèvre",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "CAM",
+    "overall": 93,
+    "rarity": "legend",
+    "stats": {
+      "pace": 88,
+      "shooting": 90,
+      "passing": 95,
+      "defending": 45,
+      "dribbling": 96,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p003",
+    "name": "Markus Breitner",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "CB",
+    "overall": 92,
+    "rarity": "legend",
+    "stats": {
+      "pace": 72,
+      "shooting": 52,
+      "passing": 78,
+      "defending": 96,
+      "dribbling": 68,
+      "physical": 93
+    }
+  },
+  {
+    "id": "p004",
+    "name": "Santiago Herrera",
+    "nationality": "AR",
+    "club": "Buenos Aires United",
+    "position": "LW",
+    "overall": 90,
+    "rarity": "legend",
+    "stats": {
+      "pace": 96,
+      "shooting": 87,
+      "passing": 88,
+      "defending": 34,
+      "dribbling": 95,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p005",
+    "name": "Gianluigi Ferretti",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "GK",
+    "overall": 91,
+    "rarity": "legend",
+    "stats": {
+      "pace": 48,
+      "shooting": 30,
+      "passing": 72,
+      "defending": 92,
+      "dribbling": 42,
+      "physical": 88
+    }
+  },
+  {
+    "id": "p006",
+    "name": "Adebayo Okonkwo",
+    "nationality": "NG",
+    "club": "Lagos FC",
+    "position": "ST",
+    "overall": 90,
+    "rarity": "legend",
+    "stats": {
+      "pace": 95,
+      "shooting": 92,
+      "passing": 78,
+      "defending": 35,
+      "dribbling": 88,
+      "physical": 90
+    }
+  },
+  {
+    "id": "p007",
+    "name": "Carlos Mendes",
+    "nationality": "PT",
+    "club": "Lisbon Lions",
+    "position": "CM",
+    "overall": 88,
+    "rarity": "elite",
+    "stats": {
+      "pace": 82,
+      "shooting": 83,
+      "passing": 92,
+      "defending": 76,
+      "dribbling": 88,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p008",
+    "name": "James Whitfield",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "RB",
+    "overall": 87,
+    "rarity": "elite",
+    "stats": {
+      "pace": 91,
+      "shooting": 62,
+      "passing": 82,
+      "defending": 88,
+      "dribbling": 80,
+      "physical": 85
+    }
+  },
+  {
+    "id": "p009",
+    "name": "Taro Nakamura",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "CAM",
+    "overall": 86,
+    "rarity": "elite",
+    "stats": {
+      "pace": 84,
+      "shooting": 85,
+      "passing": 90,
+      "defending": 42,
+      "dribbling": 91,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p010",
+    "name": "Alejandro Ruiz",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "CDM",
+    "overall": 89,
+    "rarity": "elite",
+    "stats": {
+      "pace": 78,
+      "shooting": 68,
+      "passing": 88,
+      "defending": 92,
+      "dribbling": 82,
+      "physical": 87
+    }
+  },
+  {
+    "id": "p011",
+    "name": "Moussa Diallo",
+    "nationality": "SN",
+    "club": "Dakar Stars",
+    "position": "CB",
+    "overall": 87,
+    "rarity": "elite",
+    "stats": {
+      "pace": 76,
+      "shooting": 45,
+      "passing": 72,
+      "defending": 91,
+      "dribbling": 65,
+      "physical": 92
+    }
+  },
+  {
+    "id": "p012",
+    "name": "Lukas van der Berg",
+    "nationality": "NL",
+    "club": "Amsterdam Rangers",
+    "position": "ST",
+    "overall": 88,
+    "rarity": "elite",
+    "stats": {
+      "pace": 90,
+      "shooting": 93,
+      "passing": 80,
+      "defending": 38,
+      "dribbling": 86,
+      "physical": 84
+    }
+  },
+  {
+    "id": "p013",
+    "name": "Romelu Janssens",
+    "nationality": "BE",
+    "club": "Brussels Galaxy",
+    "position": "LW",
+    "overall": 86,
+    "rarity": "elite",
+    "stats": {
+      "pace": 93,
+      "shooting": 84,
+      "passing": 83,
+      "defending": 40,
+      "dribbling": 90,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p014",
+    "name": "Mateo Kovačić",
+    "nationality": "HR",
+    "club": "London Athletic",
+    "position": "CM",
+    "overall": 85,
+    "rarity": "elite",
+    "stats": {
+      "pace": 80,
+      "shooting": 76,
+      "passing": 90,
+      "defending": 80,
+      "dribbling": 88,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p015",
+    "name": "Emre Yılmaz",
+    "nationality": "TR",
+    "club": "Istanbul Power",
+    "position": "RW",
+    "overall": 86,
+    "rarity": "elite",
+    "stats": {
+      "pace": 92,
+      "shooting": 84,
+      "passing": 82,
+      "defending": 36,
+      "dribbling": 89,
+      "physical": 73
+    }
+  },
+  {
+    "id": "p016",
+    "name": "Park Min-jun",
+    "nationality": "KR",
+    "club": "Seoul Strikers",
+    "position": "ST",
+    "overall": 85,
+    "rarity": "elite",
+    "stats": {
+      "pace": 89,
+      "shooting": 90,
+      "passing": 78,
+      "defending": 35,
+      "dribbling": 86,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p017",
+    "name": "Omar Hassan",
+    "nationality": "EG",
+    "club": "Cairo Pharaohs",
+    "position": "GK",
+    "overall": 85,
+    "rarity": "elite",
+    "stats": {
+      "pace": 45,
+      "shooting": 28,
+      "passing": 68,
+      "defending": 88,
+      "dribbling": 38,
+      "physical": 86
+    }
+  },
+  {
+    "id": "p018",
+    "name": "Erik Lindqvist",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "CB",
+    "overall": 89,
+    "rarity": "elite",
+    "stats": {
+      "pace": 74,
+      "shooting": 50,
+      "passing": 76,
+      "defending": 93,
+      "dribbling": 70,
+      "physical": 91
+    }
+  },
+  {
+    "id": "p019",
+    "name": "Juan Pablo Moreno",
+    "nationality": "MX",
+    "club": "Mexico City Jaguars",
+    "position": "LB",
+    "overall": 88,
+    "rarity": "elite",
+    "stats": {
+      "pace": 90,
+      "shooting": 58,
+      "passing": 84,
+      "defending": 88,
+      "dribbling": 82,
+      "physical": 84
+    }
+  },
+  {
+    "id": "p020",
+    "name": "Daniel Thompson",
+    "nationality": "US",
+    "club": "New York Cosmos",
+    "position": "CM",
+    "overall": 85,
+    "rarity": "elite",
+    "stats": {
+      "pace": 81,
+      "shooting": 80,
+      "passing": 88,
+      "defending": 78,
+      "dribbling": 84,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p021",
+    "name": "Fernando Reyes",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "CM",
+    "overall": 83,
+    "rarity": "gold",
+    "stats": {
+      "pace": 78,
+      "shooting": 79,
+      "passing": 87,
+      "defending": 75,
+      "dribbling": 84,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p022",
+    "name": "Callum McBride",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "ST",
+    "overall": 82,
+    "rarity": "gold",
+    "stats": {
+      "pace": 86,
+      "shooting": 88,
+      "passing": 72,
+      "defending": 36,
+      "dribbling": 80,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p023",
+    "name": "Rafael Lima",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "LW",
+    "overall": 84,
+    "rarity": "gold",
+    "stats": {
+      "pace": 92,
+      "shooting": 80,
+      "passing": 81,
+      "defending": 35,
+      "dribbling": 88,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p024",
+    "name": "Youssef Benmoussa",
+    "nationality": "MA",
+    "club": "Cairo Pharaohs",
+    "position": "CDM",
+    "overall": 80,
+    "rarity": "gold",
+    "stats": {
+      "pace": 74,
+      "shooting": 62,
+      "passing": 80,
+      "defending": 84,
+      "dribbling": 72,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p025",
+    "name": "Liam O'Sullivan",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "GK",
+    "overall": 81,
+    "rarity": "gold",
+    "stats": {
+      "pace": 42,
+      "shooting": 26,
+      "passing": 65,
+      "defending": 84,
+      "dribbling": 35,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p026",
+    "name": "Kofi Mensah",
+    "nationality": "GH",
+    "club": "Lagos FC",
+    "position": "RW",
+    "overall": 83,
+    "rarity": "gold",
+    "stats": {
+      "pace": 91,
+      "shooting": 80,
+      "passing": 78,
+      "defending": 38,
+      "dribbling": 87,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p027",
+    "name": "Niklas Holm",
+    "nationality": "DK",
+    "club": "Stockholm Frost",
+    "position": "CB",
+    "overall": 82,
+    "rarity": "gold",
+    "stats": {
+      "pace": 70,
+      "shooting": 48,
+      "passing": 72,
+      "defending": 86,
+      "dribbling": 62,
+      "physical": 85
+    }
+  },
+  {
+    "id": "p028",
+    "name": "Thiago Oliveira",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "CAM",
+    "overall": 84,
+    "rarity": "gold",
+    "stats": {
+      "pace": 82,
+      "shooting": 83,
+      "passing": 88,
+      "defending": 40,
+      "dribbling": 87,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p029",
+    "name": "Hugo Dupont",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "LB",
+    "overall": 81,
+    "rarity": "gold",
+    "stats": {
+      "pace": 85,
+      "shooting": 55,
+      "passing": 78,
+      "defending": 82,
+      "dribbling": 76,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p030",
+    "name": "Koji Tanaka",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "CM",
+    "overall": 79,
+    "rarity": "gold",
+    "stats": {
+      "pace": 76,
+      "shooting": 72,
+      "passing": 84,
+      "defending": 74,
+      "dribbling": 80,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p031",
+    "name": "Andrés Valderrama",
+    "nationality": "CO",
+    "club": "Buenos Aires United",
+    "position": "ST",
+    "overall": 81,
+    "rarity": "gold",
+    "stats": {
+      "pace": 84,
+      "shooting": 86,
+      "passing": 74,
+      "defending": 32,
+      "dribbling": 82,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p032",
+    "name": "Nikola Petrović",
+    "nationality": "RS",
+    "club": "Istanbul Power",
+    "position": "CB",
+    "overall": 80,
+    "rarity": "gold",
+    "stats": {
+      "pace": 68,
+      "shooting": 46,
+      "passing": 70,
+      "defending": 84,
+      "dribbling": 60,
+      "physical": 84
+    }
+  },
+  {
+    "id": "p033",
+    "name": "Sebastian Müller",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "RB",
+    "overall": 83,
+    "rarity": "gold",
+    "stats": {
+      "pace": 86,
+      "shooting": 60,
+      "passing": 80,
+      "defending": 84,
+      "dribbling": 78,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p034",
+    "name": "Giovanni Bianchi",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "CM",
+    "overall": 82,
+    "rarity": "gold",
+    "stats": {
+      "pace": 76,
+      "shooting": 78,
+      "passing": 86,
+      "defending": 76,
+      "dribbling": 82,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p035",
+    "name": "Mamadou Traoré",
+    "nationality": "ML",
+    "club": "Dakar Stars",
+    "position": "CDM",
+    "overall": 78,
+    "rarity": "gold",
+    "stats": {
+      "pace": 72,
+      "shooting": 58,
+      "passing": 76,
+      "defending": 82,
+      "dribbling": 68,
+      "physical": 84
+    }
+  },
+  {
+    "id": "p036",
+    "name": "Joris Vandenberghe",
+    "nationality": "BE",
+    "club": "Brussels Galaxy",
+    "position": "GK",
+    "overall": 80,
+    "rarity": "gold",
+    "stats": {
+      "pace": 40,
+      "shooting": 25,
+      "passing": 66,
+      "defending": 83,
+      "dribbling": 34,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p037",
+    "name": "Leandro Suárez",
+    "nationality": "UY",
+    "club": "Buenos Aires United",
+    "position": "RW",
+    "overall": 79,
+    "rarity": "gold",
+    "stats": {
+      "pace": 88,
+      "shooting": 76,
+      "passing": 76,
+      "defending": 35,
+      "dribbling": 84,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p038",
+    "name": "Kacper Nowak",
+    "nationality": "PL",
+    "club": "Munich Thunder",
+    "position": "ST",
+    "overall": 80,
+    "rarity": "gold",
+    "stats": {
+      "pace": 82,
+      "shooting": 85,
+      "passing": 72,
+      "defending": 34,
+      "dribbling": 78,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p039",
+    "name": "Nuno Almeida",
+    "nationality": "PT",
+    "club": "Lisbon Lions",
+    "position": "LB",
+    "overall": 78,
+    "rarity": "gold",
+    "stats": {
+      "pace": 84,
+      "shooting": 52,
+      "passing": 76,
+      "defending": 80,
+      "dribbling": 74,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p040",
+    "name": "Max Gruber",
+    "nationality": "AT",
+    "club": "Munich Thunder",
+    "position": "CB",
+    "overall": 79,
+    "rarity": "gold",
+    "stats": {
+      "pace": 66,
+      "shooting": 44,
+      "passing": 68,
+      "defending": 83,
+      "dribbling": 58,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p041",
+    "name": "Javier Castillo",
+    "nationality": "CL",
+    "club": "Mexico City Jaguars",
+    "position": "ST",
+    "overall": 77,
+    "rarity": "gold",
+    "stats": {
+      "pace": 82,
+      "shooting": 82,
+      "passing": 70,
+      "defending": 30,
+      "dribbling": 78,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p042",
+    "name": "Souleymane Camara",
+    "nationality": "CM",
+    "club": "Dakar Stars",
+    "position": "LW",
+    "overall": 78,
+    "rarity": "gold",
+    "stats": {
+      "pace": 88,
+      "shooting": 74,
+      "passing": 76,
+      "defending": 34,
+      "dribbling": 82,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p043",
+    "name": "Adam Eriksson",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "CM",
+    "overall": 78,
+    "rarity": "gold",
+    "stats": {
+      "pace": 74,
+      "shooting": 72,
+      "passing": 82,
+      "defending": 74,
+      "dribbling": 78,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p044",
+    "name": "Diogo Ferreira",
+    "nationality": "PT",
+    "club": "Lisbon Lions",
+    "position": "RW",
+    "overall": 80,
+    "rarity": "gold",
+    "stats": {
+      "pace": 88,
+      "shooting": 78,
+      "passing": 76,
+      "defending": 36,
+      "dribbling": 84,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p045",
+    "name": "Florian Meier",
+    "nationality": "CH",
+    "club": "Munich Thunder",
+    "position": "GK",
+    "overall": 79,
+    "rarity": "gold",
+    "stats": {
+      "pace": 38,
+      "shooting": 26,
+      "passing": 64,
+      "defending": 82,
+      "dribbling": 32,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p046",
+    "name": "Kevin Harper",
+    "nationality": "CA",
+    "club": "New York Cosmos",
+    "position": "CDM",
+    "overall": 76,
+    "rarity": "gold",
+    "stats": {
+      "pace": 70,
+      "shooting": 58,
+      "passing": 74,
+      "defending": 80,
+      "dribbling": 68,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p047",
+    "name": "Ibrahima Ndiaye",
+    "nationality": "SN",
+    "club": "Dakar Stars",
+    "position": "ST",
+    "overall": 79,
+    "rarity": "gold",
+    "stats": {
+      "pace": 84,
+      "shooting": 82,
+      "passing": 68,
+      "defending": 32,
+      "dribbling": 78,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p048",
+    "name": "Henrik Larsen",
+    "nationality": "NO",
+    "club": "Stockholm Frost",
+    "position": "CB",
+    "overall": 76,
+    "rarity": "gold",
+    "stats": {
+      "pace": 64,
+      "shooting": 42,
+      "passing": 66,
+      "defending": 80,
+      "dribbling": 56,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p049",
+    "name": "Marcos Delgado",
+    "nationality": "AR",
+    "club": "Buenos Aires United",
+    "position": "RB",
+    "overall": 77,
+    "rarity": "gold",
+    "stats": {
+      "pace": 82,
+      "shooting": 55,
+      "passing": 74,
+      "defending": 80,
+      "dribbling": 72,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p050",
+    "name": "Pierre Girard",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "ST",
+    "overall": 84,
+    "rarity": "gold",
+    "stats": {
+      "pace": 88,
+      "shooting": 89,
+      "passing": 76,
+      "defending": 34,
+      "dribbling": 84,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p051",
+    "name": "Serkan Demir",
+    "nationality": "TR",
+    "club": "Istanbul Power",
+    "position": "CB",
+    "overall": 77,
+    "rarity": "gold",
+    "stats": {
+      "pace": 66,
+      "shooting": 42,
+      "passing": 66,
+      "defending": 82,
+      "dribbling": 58,
+      "physical": 80
+    }
+  },
+  {
+    "id": "p052",
+    "name": "Idrissa Coulibaly",
+    "nationality": "CI",
+    "club": "Lagos FC",
+    "position": "CM",
+    "overall": 76,
+    "rarity": "gold",
+    "stats": {
+      "pace": 72,
+      "shooting": 70,
+      "passing": 80,
+      "defending": 72,
+      "dribbling": 76,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p053",
+    "name": "Willem de Jonge",
+    "nationality": "NL",
+    "club": "Amsterdam Rangers",
+    "position": "CAM",
+    "overall": 81,
+    "rarity": "gold",
+    "stats": {
+      "pace": 78,
+      "shooting": 80,
+      "passing": 86,
+      "defending": 40,
+      "dribbling": 84,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p054",
+    "name": "Connor Mitchell",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "ST",
+    "overall": 76,
+    "rarity": "gold",
+    "stats": {
+      "pace": 80,
+      "shooting": 82,
+      "passing": 68,
+      "defending": 30,
+      "dribbling": 74,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p055",
+    "name": "Lorenzo Esposito",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "GK",
+    "overall": 76,
+    "rarity": "gold",
+    "stats": {
+      "pace": 36,
+      "shooting": 25,
+      "passing": 62,
+      "defending": 80,
+      "dribbling": 30,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p056",
+    "name": "Oscar Henriksson",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "RW",
+    "overall": 75,
+    "rarity": "gold",
+    "stats": {
+      "pace": 86,
+      "shooting": 72,
+      "passing": 72,
+      "defending": 34,
+      "dribbling": 80,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p057",
+    "name": "Étienne Moreau",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "CB",
+    "overall": 78,
+    "rarity": "gold",
+    "stats": {
+      "pace": 66,
+      "shooting": 44,
+      "passing": 68,
+      "defending": 82,
+      "dribbling": 58,
+      "physical": 82
+    }
+  },
+  {
+    "id": "p058",
+    "name": "Roberto Vargas",
+    "nationality": "MX",
+    "club": "Mexico City Jaguars",
+    "position": "LB",
+    "overall": 76,
+    "rarity": "gold",
+    "stats": {
+      "pace": 82,
+      "shooting": 50,
+      "passing": 72,
+      "defending": 78,
+      "dribbling": 70,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p059",
+    "name": "Tobias Richter",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "CDM",
+    "overall": 75,
+    "rarity": "gold",
+    "stats": {
+      "pace": 68,
+      "shooting": 56,
+      "passing": 74,
+      "defending": 80,
+      "dribbling": 66,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p060",
+    "name": "Lucas Pereira",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "CM",
+    "overall": 75,
+    "rarity": "gold",
+    "stats": {
+      "pace": 72,
+      "shooting": 70,
+      "passing": 80,
+      "defending": 70,
+      "dribbling": 78,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p061",
+    "name": "Samuel Osei",
+    "nationality": "GH",
+    "club": "Lagos FC",
+    "position": "CB",
+    "overall": 74,
+    "rarity": "silver",
+    "stats": {
+      "pace": 64,
+      "shooting": 38,
+      "passing": 62,
+      "defending": 78,
+      "dribbling": 54,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p062",
+    "name": "Cristian Rojas",
+    "nationality": "CO",
+    "club": "Mexico City Jaguars",
+    "position": "ST",
+    "overall": 73,
+    "rarity": "silver",
+    "stats": {
+      "pace": 80,
+      "shooting": 78,
+      "passing": 64,
+      "defending": 30,
+      "dribbling": 74,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p063",
+    "name": "Vincent Clément",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "RB",
+    "overall": 72,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 50,
+      "passing": 68,
+      "defending": 76,
+      "dribbling": 66,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p064",
+    "name": "Yuto Shimizu",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "LW",
+    "overall": 71,
+    "rarity": "silver",
+    "stats": {
+      "pace": 82,
+      "shooting": 68,
+      "passing": 70,
+      "defending": 30,
+      "dribbling": 78,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p065",
+    "name": "Sven Bergström",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "GK",
+    "overall": 72,
+    "rarity": "silver",
+    "stats": {
+      "pace": 34,
+      "shooting": 25,
+      "passing": 58,
+      "defending": 76,
+      "dribbling": 28,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p066",
+    "name": "Ahmed El-Sayed",
+    "nationality": "EG",
+    "club": "Cairo Pharaohs",
+    "position": "CM",
+    "overall": 73,
+    "rarity": "silver",
+    "stats": {
+      "pace": 70,
+      "shooting": 68,
+      "passing": 76,
+      "defending": 68,
+      "dribbling": 74,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p067",
+    "name": "Diego Fuentes",
+    "nationality": "AR",
+    "club": "Buenos Aires United",
+    "position": "CAM",
+    "overall": 74,
+    "rarity": "silver",
+    "stats": {
+      "pace": 74,
+      "shooting": 74,
+      "passing": 78,
+      "defending": 36,
+      "dribbling": 80,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p068",
+    "name": "Paul Deschamps",
+    "nationality": "FR",
+    "club": "Brussels Galaxy",
+    "position": "CDM",
+    "overall": 72,
+    "rarity": "silver",
+    "stats": {
+      "pace": 66,
+      "shooting": 54,
+      "passing": 70,
+      "defending": 76,
+      "dribbling": 62,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p069",
+    "name": "Isaac Appiah",
+    "nationality": "GH",
+    "club": "Lagos FC",
+    "position": "RW",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 82,
+      "shooting": 66,
+      "passing": 66,
+      "defending": 32,
+      "dribbling": 76,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p070",
+    "name": "Nicolás Gutiérrez",
+    "nationality": "UY",
+    "club": "Rio Dynamo",
+    "position": "CB",
+    "overall": 71,
+    "rarity": "silver",
+    "stats": {
+      "pace": 60,
+      "shooting": 38,
+      "passing": 60,
+      "defending": 76,
+      "dribbling": 50,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p071",
+    "name": "Thomas Beck",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "ST",
+    "overall": 72,
+    "rarity": "silver",
+    "stats": {
+      "pace": 76,
+      "shooting": 78,
+      "passing": 64,
+      "defending": 28,
+      "dribbling": 72,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p072",
+    "name": "Marco Colombo",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "LB",
+    "overall": 72,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 46,
+      "passing": 68,
+      "defending": 76,
+      "dribbling": 66,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p073",
+    "name": "Ismaël Touré",
+    "nationality": "CI",
+    "club": "Dakar Stars",
+    "position": "ST",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 74,
+      "passing": 62,
+      "defending": 28,
+      "dribbling": 72,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p074",
+    "name": "Jakub Zieliński",
+    "nationality": "PL",
+    "club": "Amsterdam Rangers",
+    "position": "CM",
+    "overall": 73,
+    "rarity": "silver",
+    "stats": {
+      "pace": 70,
+      "shooting": 68,
+      "passing": 76,
+      "defending": 68,
+      "dribbling": 74,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p075",
+    "name": "Hassan Mahmoud",
+    "nationality": "MA",
+    "club": "Cairo Pharaohs",
+    "position": "RB",
+    "overall": 69,
+    "rarity": "silver",
+    "stats": {
+      "pace": 76,
+      "shooting": 46,
+      "passing": 64,
+      "defending": 72,
+      "dribbling": 62,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p076",
+    "name": "Charlie Adams",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "GK",
+    "overall": 74,
+    "rarity": "silver",
+    "stats": {
+      "pace": 35,
+      "shooting": 25,
+      "passing": 60,
+      "defending": 78,
+      "dribbling": 30,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p077",
+    "name": "Fabio Moreira",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "RW",
+    "overall": 74,
+    "rarity": "silver",
+    "stats": {
+      "pace": 84,
+      "shooting": 72,
+      "passing": 70,
+      "defending": 32,
+      "dribbling": 78,
+      "physical": 64
+    }
+  },
+  {
+    "id": "p078",
+    "name": "Babacar Sow",
+    "nationality": "SN",
+    "club": "Dakar Stars",
+    "position": "CB",
+    "overall": 71,
+    "rarity": "silver",
+    "stats": {
+      "pace": 60,
+      "shooting": 36,
+      "passing": 58,
+      "defending": 76,
+      "dribbling": 48,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p079",
+    "name": "Lee Sung-ho",
+    "nationality": "KR",
+    "club": "Seoul Strikers",
+    "position": "LW",
+    "overall": 73,
+    "rarity": "silver",
+    "stats": {
+      "pace": 84,
+      "shooting": 70,
+      "passing": 70,
+      "defending": 30,
+      "dribbling": 78,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p080",
+    "name": "Tyler Brooks",
+    "nationality": "US",
+    "club": "New York Cosmos",
+    "position": "ST",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 76,
+      "shooting": 76,
+      "passing": 62,
+      "defending": 28,
+      "dribbling": 70,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p081",
+    "name": "Álvaro Mendoza",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "CB",
+    "overall": 74,
+    "rarity": "silver",
+    "stats": {
+      "pace": 62,
+      "shooting": 40,
+      "passing": 64,
+      "defending": 78,
+      "dribbling": 56,
+      "physical": 78
+    }
+  },
+  {
+    "id": "p082",
+    "name": "Stijn Willems",
+    "nationality": "BE",
+    "club": "Brussels Galaxy",
+    "position": "ST",
+    "overall": 74,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 80,
+      "passing": 66,
+      "defending": 30,
+      "dribbling": 72,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p083",
+    "name": "Tomáš Horváth",
+    "nationality": "HR",
+    "club": "Istanbul Power",
+    "position": "CDM",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 64,
+      "shooting": 52,
+      "passing": 68,
+      "defending": 74,
+      "dribbling": 60,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p084",
+    "name": "Jordan Clarke",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "CM",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 66,
+      "shooting": 62,
+      "passing": 72,
+      "defending": 64,
+      "dribbling": 68,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p085",
+    "name": "Felipe Araya",
+    "nationality": "CL",
+    "club": "Buenos Aires United",
+    "position": "LB",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 76,
+      "shooting": 44,
+      "passing": 64,
+      "defending": 72,
+      "dribbling": 62,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p086",
+    "name": "Denis Schneider",
+    "nationality": "AT",
+    "club": "Munich Thunder",
+    "position": "GK",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 32,
+      "shooting": 25,
+      "passing": 56,
+      "defending": 74,
+      "dribbling": 28,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p087",
+    "name": "Emmanuel Fofana",
+    "nationality": "CM",
+    "club": "Lagos FC",
+    "position": "CM",
+    "overall": 69,
+    "rarity": "silver",
+    "stats": {
+      "pace": 66,
+      "shooting": 64,
+      "passing": 72,
+      "defending": 66,
+      "dribbling": 68,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p088",
+    "name": "Gerard Pujol",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "RB",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 74,
+      "shooting": 46,
+      "passing": 64,
+      "defending": 72,
+      "dribbling": 62,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p089",
+    "name": "Hiroshi Watanabe",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "CB",
+    "overall": 67,
+    "rarity": "silver",
+    "stats": {
+      "pace": 58,
+      "shooting": 34,
+      "passing": 56,
+      "defending": 72,
+      "dribbling": 48,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p090",
+    "name": "Gabriel Monteiro",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "CDM",
+    "overall": 69,
+    "rarity": "silver",
+    "stats": {
+      "pace": 64,
+      "shooting": 50,
+      "passing": 66,
+      "defending": 74,
+      "dribbling": 58,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p091",
+    "name": "Miloš Jovanović",
+    "nationality": "RS",
+    "club": "Istanbul Power",
+    "position": "ST",
+    "overall": 71,
+    "rarity": "silver",
+    "stats": {
+      "pace": 76,
+      "shooting": 76,
+      "passing": 62,
+      "defending": 28,
+      "dribbling": 70,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p092",
+    "name": "Patrick O'Brien",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "CM",
+    "overall": 67,
+    "rarity": "silver",
+    "stats": {
+      "pace": 64,
+      "shooting": 62,
+      "passing": 72,
+      "defending": 64,
+      "dribbling": 66,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p093",
+    "name": "Brahim Khedira",
+    "nationality": "MA",
+    "club": "Paris Elite FC",
+    "position": "LW",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 80,
+      "shooting": 64,
+      "passing": 66,
+      "defending": 30,
+      "dribbling": 74,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p094",
+    "name": "Jan de Groot",
+    "nationality": "NL",
+    "club": "Amsterdam Rangers",
+    "position": "CB",
+    "overall": 69,
+    "rarity": "silver",
+    "stats": {
+      "pace": 58,
+      "shooting": 36,
+      "passing": 58,
+      "defending": 74,
+      "dribbling": 48,
+      "physical": 74
+    }
+  },
+  {
+    "id": "p095",
+    "name": "Kamil Wojcik",
+    "nationality": "PL",
+    "club": "Amsterdam Rangers",
+    "position": "LB",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 74,
+      "shooting": 42,
+      "passing": 60,
+      "defending": 68,
+      "dribbling": 58,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p096",
+    "name": "Musa Abdullahi",
+    "nationality": "NG",
+    "club": "Lagos FC",
+    "position": "GK",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 30,
+      "shooting": 25,
+      "passing": 54,
+      "defending": 72,
+      "dribbling": 26,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p097",
+    "name": "André Cardoso",
+    "nationality": "PT",
+    "club": "Lisbon Lions",
+    "position": "ST",
+    "overall": 67,
+    "rarity": "silver",
+    "stats": {
+      "pace": 74,
+      "shooting": 72,
+      "passing": 58,
+      "defending": 28,
+      "dribbling": 68,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p098",
+    "name": "Ousmane Dembélé",
+    "nationality": "ML",
+    "club": "Dakar Stars",
+    "position": "RW",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 60,
+      "passing": 62,
+      "defending": 28,
+      "dribbling": 72,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p099",
+    "name": "Emir Kaya",
+    "nationality": "TR",
+    "club": "Istanbul Power",
+    "position": "CAM",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 68,
+      "shooting": 68,
+      "passing": 74,
+      "defending": 35,
+      "dribbling": 74,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p100",
+    "name": "Ryan Campbell",
+    "nationality": "CA",
+    "club": "New York Cosmos",
+    "position": "CB",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 56,
+      "shooting": 34,
+      "passing": 56,
+      "defending": 70,
+      "dribbling": 46,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p101",
+    "name": "Matteo Rinaldi",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "RB",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 72,
+      "shooting": 44,
+      "passing": 62,
+      "defending": 70,
+      "dribbling": 58,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p102",
+    "name": "Lasse Kristiansen",
+    "nationality": "DK",
+    "club": "Stockholm Frost",
+    "position": "CM",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 62,
+      "shooting": 58,
+      "passing": 70,
+      "defending": 62,
+      "dribbling": 66,
+      "physical": 64
+    }
+  },
+  {
+    "id": "p103",
+    "name": "Hugo Sánchez",
+    "nationality": "MX",
+    "club": "Mexico City Jaguars",
+    "position": "ST",
+    "overall": 73,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 78,
+      "passing": 64,
+      "defending": 28,
+      "dribbling": 74,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p104",
+    "name": "Abdoulaye Sylla",
+    "nationality": "SN",
+    "club": "Dakar Stars",
+    "position": "LB",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 74,
+      "shooting": 42,
+      "passing": 62,
+      "defending": 70,
+      "dribbling": 58,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p105",
+    "name": "Ben Taylor",
+    "nationality": "EN",
+    "club": "Sydney Wave",
+    "position": "CDM",
+    "overall": 67,
+    "rarity": "silver",
+    "stats": {
+      "pace": 62,
+      "shooting": 48,
+      "passing": 64,
+      "defending": 72,
+      "dribbling": 56,
+      "physical": 70
+    }
+  },
+  {
+    "id": "p106",
+    "name": "Marcel Hofmann",
+    "nationality": "CH",
+    "club": "Munich Thunder",
+    "position": "CM",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 62,
+      "shooting": 60,
+      "passing": 70,
+      "defending": 62,
+      "dribbling": 66,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p107",
+    "name": "Cho Jun-seo",
+    "nationality": "KR",
+    "club": "Seoul Strikers",
+    "position": "GK",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 30,
+      "shooting": 25,
+      "passing": 52,
+      "defending": 70,
+      "dribbling": 26,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p108",
+    "name": "Mehdi Benali",
+    "nationality": "MA",
+    "club": "Cairo Pharaohs",
+    "position": "CB",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 58,
+      "shooting": 34,
+      "passing": 56,
+      "defending": 72,
+      "dribbling": 48,
+      "physical": 72
+    }
+  },
+  {
+    "id": "p109",
+    "name": "Darren Woods",
+    "nationality": "US",
+    "club": "New York Cosmos",
+    "position": "RW",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 78,
+      "shooting": 62,
+      "passing": 62,
+      "defending": 28,
+      "dribbling": 72,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p110",
+    "name": "Bruno Costa",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "LW",
+    "overall": 70,
+    "rarity": "silver",
+    "stats": {
+      "pace": 82,
+      "shooting": 66,
+      "passing": 68,
+      "defending": 28,
+      "dribbling": 76,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p111",
+    "name": "Oliver Jensen",
+    "nationality": "DK",
+    "club": "Amsterdam Rangers",
+    "position": "ST",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 72,
+      "shooting": 72,
+      "passing": 58,
+      "defending": 28,
+      "dribbling": 66,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p112",
+    "name": "Raphaël Beaumont",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "CB",
+    "overall": 72,
+    "rarity": "silver",
+    "stats": {
+      "pace": 60,
+      "shooting": 38,
+      "passing": 60,
+      "defending": 76,
+      "dribbling": 50,
+      "physical": 76
+    }
+  },
+  {
+    "id": "p113",
+    "name": "Carlos Espinoza",
+    "nationality": "CL",
+    "club": "Buenos Aires United",
+    "position": "RB",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 72,
+      "shooting": 42,
+      "passing": 60,
+      "defending": 68,
+      "dribbling": 58,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p114",
+    "name": "Simon Poulsen",
+    "nationality": "NO",
+    "club": "Stockholm Frost",
+    "position": "ST",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 72,
+      "shooting": 70,
+      "passing": 56,
+      "defending": 26,
+      "dribbling": 64,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p115",
+    "name": "Giuseppe Marchetti",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "CAM",
+    "overall": 69,
+    "rarity": "silver",
+    "stats": {
+      "pace": 66,
+      "shooting": 68,
+      "passing": 74,
+      "defending": 34,
+      "dribbling": 72,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p116",
+    "name": "Kwame Asante",
+    "nationality": "GH",
+    "club": "Dakar Stars",
+    "position": "CM",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 62,
+      "shooting": 58,
+      "passing": 68,
+      "defending": 62,
+      "dribbling": 64,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p117",
+    "name": "Stefan Ilić",
+    "nationality": "RS",
+    "club": "Istanbul Power",
+    "position": "LB",
+    "overall": 67,
+    "rarity": "silver",
+    "stats": {
+      "pace": 74,
+      "shooting": 42,
+      "passing": 62,
+      "defending": 70,
+      "dribbling": 58,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p118",
+    "name": "Hayato Mori",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "GK",
+    "overall": 65,
+    "rarity": "silver",
+    "stats": {
+      "pace": 28,
+      "shooting": 25,
+      "passing": 50,
+      "defending": 68,
+      "dribbling": 26,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p119",
+    "name": "Luis Aguilar",
+    "nationality": "MX",
+    "club": "Mexico City Jaguars",
+    "position": "CM",
+    "overall": 68,
+    "rarity": "silver",
+    "stats": {
+      "pace": 64,
+      "shooting": 62,
+      "passing": 72,
+      "defending": 64,
+      "dribbling": 68,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p120",
+    "name": "Jack Williams",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "CDM",
+    "overall": 66,
+    "rarity": "silver",
+    "stats": {
+      "pace": 60,
+      "shooting": 48,
+      "passing": 62,
+      "defending": 70,
+      "dribbling": 54,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p121",
+    "name": "Vladimír Novotný",
+    "nationality": "PL",
+    "club": "Brussels Galaxy",
+    "position": "CB",
+    "overall": 64,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 54,
+      "shooting": 32,
+      "passing": 52,
+      "defending": 68,
+      "dribbling": 44,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p122",
+    "name": "Rodrigo Paz",
+    "nationality": "CO",
+    "club": "Mexico City Jaguars",
+    "position": "ST",
+    "overall": 62,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 70,
+      "shooting": 66,
+      "passing": 52,
+      "defending": 26,
+      "dribbling": 62,
+      "physical": 64
+    }
+  },
+  {
+    "id": "p123",
+    "name": "Nathan Hall",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "LW",
+    "overall": 58,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 70,
+      "shooting": 54,
+      "passing": 56,
+      "defending": 26,
+      "dribbling": 64,
+      "physical": 48
+    }
+  },
+  {
+    "id": "p124",
+    "name": "Romain Laurent",
+    "nationality": "FR",
+    "club": "Paris Elite FC",
+    "position": "GK",
+    "overall": 60,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 28,
+      "shooting": 25,
+      "passing": 48,
+      "defending": 64,
+      "dribbling": 26,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p125",
+    "name": "André Vieira",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "CB",
+    "overall": 60,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 50,
+      "shooting": 30,
+      "passing": 48,
+      "defending": 66,
+      "dribbling": 40,
+      "physical": 64
+    }
+  },
+  {
+    "id": "p126",
+    "name": "Kevin Schulz",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "RB",
+    "overall": 58,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 66,
+      "shooting": 38,
+      "passing": 54,
+      "defending": 62,
+      "dribbling": 50,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p127",
+    "name": "Alejandro Barrios",
+    "nationality": "AR",
+    "club": "Buenos Aires United",
+    "position": "CM",
+    "overall": 61,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 56,
+      "passing": 66,
+      "defending": 56,
+      "dribbling": 62,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p128",
+    "name": "Amadou Keita",
+    "nationality": "ML",
+    "club": "Lagos FC",
+    "position": "ST",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 64,
+      "shooting": 60,
+      "passing": 46,
+      "defending": 25,
+      "dribbling": 56,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p129",
+    "name": "Robin Claes",
+    "nationality": "BE",
+    "club": "Brussels Galaxy",
+    "position": "RW",
+    "overall": 57,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 68,
+      "shooting": 52,
+      "passing": 54,
+      "defending": 26,
+      "dribbling": 64,
+      "physical": 48
+    }
+  },
+  {
+    "id": "p130",
+    "name": "Paolo Conti",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "CDM",
+    "overall": 62,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 56,
+      "shooting": 44,
+      "passing": 60,
+      "defending": 66,
+      "dribbling": 50,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p131",
+    "name": "Tariq Nasser",
+    "nationality": "EG",
+    "club": "Cairo Pharaohs",
+    "position": "CB",
+    "overall": 58,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 48,
+      "shooting": 28,
+      "passing": 46,
+      "defending": 64,
+      "dribbling": 38,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p132",
+    "name": "Riku Saito",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "ST",
+    "overall": 59,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 66,
+      "shooting": 64,
+      "passing": 50,
+      "defending": 26,
+      "dribbling": 60,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p133",
+    "name": "Oscar Nilsson",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "LB",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 64,
+      "shooting": 34,
+      "passing": 52,
+      "defending": 60,
+      "dribbling": 48,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p134",
+    "name": "Francisco Sepúlveda",
+    "nationality": "CL",
+    "club": "Mexico City Jaguars",
+    "position": "GK",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 26,
+      "shooting": 25,
+      "passing": 42,
+      "defending": 58,
+      "dribbling": 25,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p135",
+    "name": "Mike Henderson",
+    "nationality": "US",
+    "club": "New York Cosmos",
+    "position": "CB",
+    "overall": 55,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 46,
+      "shooting": 28,
+      "passing": 44,
+      "defending": 60,
+      "dribbling": 36,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p136",
+    "name": "Pieter van Dijk",
+    "nationality": "NL",
+    "club": "Amsterdam Rangers",
+    "position": "CM",
+    "overall": 62,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 56,
+      "passing": 66,
+      "defending": 58,
+      "dribbling": 62,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p137",
+    "name": "Matías Echeverría",
+    "nationality": "UY",
+    "club": "Buenos Aires United",
+    "position": "RW",
+    "overall": 60,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 72,
+      "shooting": 56,
+      "passing": 58,
+      "defending": 26,
+      "dribbling": 66,
+      "physical": 50
+    }
+  },
+  {
+    "id": "p138",
+    "name": "Modou Fall",
+    "nationality": "SN",
+    "club": "Dakar Stars",
+    "position": "ST",
+    "overall": 55,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 62,
+      "shooting": 60,
+      "passing": 44,
+      "defending": 25,
+      "dribbling": 54,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p139",
+    "name": "Lukas Berger",
+    "nationality": "AT",
+    "club": "Munich Thunder",
+    "position": "LB",
+    "overall": 57,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 64,
+      "shooting": 34,
+      "passing": 52,
+      "defending": 62,
+      "dribbling": 48,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p140",
+    "name": "Song Wei-lin",
+    "nationality": "KR",
+    "club": "Seoul Strikers",
+    "position": "CAM",
+    "overall": 60,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 58,
+      "passing": 66,
+      "defending": 30,
+      "dribbling": 64,
+      "physical": 50
+    }
+  },
+  {
+    "id": "p141",
+    "name": "Jacob Morrison",
+    "nationality": "CA",
+    "club": "New York Cosmos",
+    "position": "ST",
+    "overall": 52,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 60,
+      "shooting": 56,
+      "passing": 42,
+      "defending": 25,
+      "dribbling": 52,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p142",
+    "name": "Álvaro Ibarra",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "GK",
+    "overall": 64,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 28,
+      "shooting": 25,
+      "passing": 50,
+      "defending": 68,
+      "dribbling": 28,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p143",
+    "name": "Issa Diop",
+    "nationality": "CI",
+    "club": "Lagos FC",
+    "position": "CB",
+    "overall": 59,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 50,
+      "shooting": 28,
+      "passing": 46,
+      "defending": 64,
+      "dribbling": 38,
+      "physical": 64
+    }
+  },
+  {
+    "id": "p144",
+    "name": "Daan Kuipers",
+    "nationality": "NL",
+    "club": "Amsterdam Rangers",
+    "position": "RB",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 64,
+      "shooting": 34,
+      "passing": 52,
+      "defending": 60,
+      "dribbling": 48,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p145",
+    "name": "Ivan Dragović",
+    "nationality": "HR",
+    "club": "Istanbul Power",
+    "position": "CM",
+    "overall": 58,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 54,
+      "shooting": 52,
+      "passing": 62,
+      "defending": 54,
+      "dribbling": 58,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p146",
+    "name": "Eduardo Rivas",
+    "nationality": "MX",
+    "club": "Mexico City Jaguars",
+    "position": "CDM",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 50,
+      "shooting": 38,
+      "passing": 54,
+      "defending": 62,
+      "dribbling": 44,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p147",
+    "name": "Jason Miller",
+    "nationality": "US",
+    "club": "New York Cosmos",
+    "position": "LW",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 66,
+      "shooting": 50,
+      "passing": 52,
+      "defending": 25,
+      "dribbling": 60,
+      "physical": 44
+    }
+  },
+  {
+    "id": "p148",
+    "name": "Samuel Amankwah",
+    "nationality": "GH",
+    "club": "Lagos FC",
+    "position": "CB",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 44,
+      "shooting": 26,
+      "passing": 42,
+      "defending": 60,
+      "dribbling": 34,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p149",
+    "name": "Theo Bernard",
+    "nationality": "FR",
+    "club": "Brussels Galaxy",
+    "position": "ST",
+    "overall": 63,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 70,
+      "shooting": 68,
+      "passing": 54,
+      "defending": 26,
+      "dribbling": 64,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p150",
+    "name": "Cengiz Arslan",
+    "nationality": "TR",
+    "club": "Istanbul Power",
+    "position": "GK",
+    "overall": 58,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 26,
+      "shooting": 25,
+      "passing": 46,
+      "defending": 62,
+      "dribbling": 25,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p151",
+    "name": "Daniel Fischer",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "LB",
+    "overall": 53,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 62,
+      "shooting": 32,
+      "passing": 48,
+      "defending": 58,
+      "dribbling": 44,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p152",
+    "name": "Jean-Pierre Mbarga",
+    "nationality": "CM",
+    "club": "Dakar Stars",
+    "position": "RW",
+    "overall": 55,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 68,
+      "shooting": 50,
+      "passing": 52,
+      "defending": 26,
+      "dribbling": 62,
+      "physical": 46
+    }
+  },
+  {
+    "id": "p153",
+    "name": "Emiliano Ríos",
+    "nationality": "AR",
+    "club": "Buenos Aires United",
+    "position": "CB",
+    "overall": 63,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 52,
+      "shooting": 30,
+      "passing": 52,
+      "defending": 68,
+      "dribbling": 42,
+      "physical": 66
+    }
+  },
+  {
+    "id": "p154",
+    "name": "Mika Virtanen",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "ST",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 54,
+      "passing": 40,
+      "defending": 25,
+      "dribbling": 50,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p155",
+    "name": "Sam Cooper",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "CM",
+    "overall": 55,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 52,
+      "shooting": 50,
+      "passing": 60,
+      "defending": 52,
+      "dribbling": 56,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p156",
+    "name": "Adrián Paredes",
+    "nationality": "CO",
+    "club": "Rio Dynamo",
+    "position": "RB",
+    "overall": 52,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 60,
+      "shooting": 30,
+      "passing": 48,
+      "defending": 56,
+      "dribbling": 44,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p157",
+    "name": "Masato Inoue",
+    "nationality": "JP",
+    "club": "Tokyo Blitz",
+    "position": "CDM",
+    "overall": 57,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 52,
+      "shooting": 38,
+      "passing": 56,
+      "defending": 62,
+      "dribbling": 46,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p158",
+    "name": "Hamza El Fassi",
+    "nationality": "MA",
+    "club": "Cairo Pharaohs",
+    "position": "LW",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 68,
+      "shooting": 52,
+      "passing": 54,
+      "defending": 26,
+      "dribbling": 62,
+      "physical": 46
+    }
+  },
+  {
+    "id": "p159",
+    "name": "George Watson",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "CB",
+    "overall": 51,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 42,
+      "shooting": 26,
+      "passing": 40,
+      "defending": 56,
+      "dribbling": 32,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p160",
+    "name": "Karim Bouchta",
+    "nationality": "MA",
+    "club": "Paris Elite FC",
+    "position": "ST",
+    "overall": 61,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 68,
+      "shooting": 66,
+      "passing": 52,
+      "defending": 26,
+      "dribbling": 62,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p161",
+    "name": "Liam Doyle",
+    "nationality": "CA",
+    "club": "Sydney Wave",
+    "position": "GK",
+    "overall": 52,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 26,
+      "shooting": 25,
+      "passing": 40,
+      "defending": 56,
+      "dribbling": 25,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p162",
+    "name": "Aleksandar Tomić",
+    "nationality": "RS",
+    "club": "Milan Rossa",
+    "position": "CM",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 50,
+      "shooting": 48,
+      "passing": 58,
+      "defending": 50,
+      "dribbling": 54,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p163",
+    "name": "Choi Dong-hyun",
+    "nationality": "KR",
+    "club": "Seoul Strikers",
+    "position": "CB",
+    "overall": 55,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 46,
+      "shooting": 28,
+      "passing": 44,
+      "defending": 60,
+      "dribbling": 36,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p164",
+    "name": "Michał Kowalski",
+    "nationality": "PL",
+    "club": "Brussels Galaxy",
+    "position": "CDM",
+    "overall": 53,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 48,
+      "shooting": 36,
+      "passing": 52,
+      "defending": 58,
+      "dribbling": 42,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p165",
+    "name": "Diogo Baptista",
+    "nationality": "PT",
+    "club": "Lisbon Lions",
+    "position": "LB",
+    "overall": 60,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 68,
+      "shooting": 36,
+      "passing": 56,
+      "defending": 64,
+      "dribbling": 52,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p166",
+    "name": "Yannick Dumont",
+    "nationality": "BE",
+    "club": "Brussels Galaxy",
+    "position": "ST",
+    "overall": 58,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 66,
+      "shooting": 62,
+      "passing": 48,
+      "defending": 26,
+      "dribbling": 58,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p167",
+    "name": "Balde Diawara",
+    "nationality": "ML",
+    "club": "Dakar Stars",
+    "position": "GK",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 26,
+      "shooting": 25,
+      "passing": 38,
+      "defending": 54,
+      "dribbling": 25,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p168",
+    "name": "Roberto Fuentes",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "RB",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 64,
+      "shooting": 34,
+      "passing": 52,
+      "defending": 60,
+      "dribbling": 48,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p169",
+    "name": "Christopher Nguyen",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "CAM",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 52,
+      "shooting": 52,
+      "passing": 60,
+      "defending": 28,
+      "dribbling": 58,
+      "physical": 44
+    }
+  },
+  {
+    "id": "p170",
+    "name": "Ibrahim Traoré",
+    "nationality": "CI",
+    "club": "Cairo Pharaohs",
+    "position": "CB",
+    "overall": 53,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 44,
+      "shooting": 26,
+      "passing": 42,
+      "defending": 58,
+      "dribbling": 34,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p171",
+    "name": "Felipe Arévalo",
+    "nationality": "UY",
+    "club": "Buenos Aires United",
+    "position": "ST",
+    "overall": 48,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 56,
+      "shooting": 52,
+      "passing": 38,
+      "defending": 25,
+      "dribbling": 48,
+      "physical": 50
+    }
+  },
+  {
+    "id": "p172",
+    "name": "Ole Andersen",
+    "nationality": "NO",
+    "club": "Stockholm Frost",
+    "position": "RW",
+    "overall": 51,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 64,
+      "shooting": 46,
+      "passing": 48,
+      "defending": 26,
+      "dribbling": 58,
+      "physical": 42
+    }
+  },
+  {
+    "id": "p173",
+    "name": "Fabrice Mbemba",
+    "nationality": "CM",
+    "club": "Lagos FC",
+    "position": "LB",
+    "overall": 52,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 62,
+      "shooting": 30,
+      "passing": 48,
+      "defending": 56,
+      "dribbling": 42,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p174",
+    "name": "Hans Wimmer",
+    "nationality": "AT",
+    "club": "Munich Thunder",
+    "position": "CM",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 46,
+      "shooting": 44,
+      "passing": 56,
+      "defending": 48,
+      "dribbling": 50,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p175",
+    "name": "Henrique Souza",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "GK",
+    "overall": 56,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 26,
+      "shooting": 25,
+      "passing": 44,
+      "defending": 60,
+      "dribbling": 25,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p176",
+    "name": "Youssef Ziani",
+    "nationality": "EG",
+    "club": "Cairo Pharaohs",
+    "position": "RB",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 28,
+      "passing": 46,
+      "defending": 54,
+      "dribbling": 42,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p177",
+    "name": "Lars Svensson",
+    "nationality": "DK",
+    "club": "Amsterdam Rangers",
+    "position": "ST",
+    "overall": 53,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 60,
+      "shooting": 58,
+      "passing": 42,
+      "defending": 25,
+      "dribbling": 52,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p178",
+    "name": "Lucas Wenger",
+    "nationality": "CH",
+    "club": "Milan Rossa",
+    "position": "CB",
+    "overall": 49,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 40,
+      "shooting": 26,
+      "passing": 38,
+      "defending": 54,
+      "dribbling": 32,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p179",
+    "name": "Oscar Medina",
+    "nationality": "MX",
+    "club": "Mexico City Jaguars",
+    "position": "CM",
+    "overall": 49,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 46,
+      "shooting": 44,
+      "passing": 54,
+      "defending": 46,
+      "dribbling": 50,
+      "physical": 50
+    }
+  },
+  {
+    "id": "p180",
+    "name": "Noah Baker",
+    "nationality": "US",
+    "club": "New York Cosmos",
+    "position": "LW",
+    "overall": 49,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 62,
+      "shooting": 44,
+      "passing": 46,
+      "defending": 25,
+      "dribbling": 54,
+      "physical": 40
+    }
+  },
+  {
+    "id": "p181",
+    "name": "Martin Rasmussen",
+    "nationality": "NO",
+    "club": "Stockholm Frost",
+    "position": "GK",
+    "overall": 48,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 25,
+      "shooting": 25,
+      "passing": 36,
+      "defending": 52,
+      "dribbling": 25,
+      "physical": 50
+    }
+  },
+  {
+    "id": "p182",
+    "name": "Joel Pettersson",
+    "nationality": "SE",
+    "club": "Stockholm Frost",
+    "position": "CDM",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 44,
+      "shooting": 32,
+      "passing": 48,
+      "defending": 56,
+      "dribbling": 38,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p183",
+    "name": "Josip Barišić",
+    "nationality": "HR",
+    "club": "Istanbul Power",
+    "position": "LB",
+    "overall": 51,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 60,
+      "shooting": 28,
+      "passing": 46,
+      "defending": 56,
+      "dribbling": 42,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p184",
+    "name": "Alain Tremblay",
+    "nationality": "CA",
+    "club": "New York Cosmos",
+    "position": "CB",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 40,
+      "shooting": 26,
+      "passing": 38,
+      "defending": 56,
+      "dribbling": 32,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p185",
+    "name": "Miguel Ángel Torres",
+    "nationality": "ES",
+    "club": "Barcelona Nova",
+    "position": "ST",
+    "overall": 64,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 72,
+      "shooting": 68,
+      "passing": 56,
+      "defending": 26,
+      "dribbling": 64,
+      "physical": 62
+    }
+  },
+  {
+    "id": "p186",
+    "name": "Kenji Yamamoto",
+    "nationality": "JP",
+    "club": "Seoul Strikers",
+    "position": "RB",
+    "overall": 51,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 30,
+      "passing": 48,
+      "defending": 56,
+      "dribbling": 42,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p187",
+    "name": "Tunde Ogunlade",
+    "nationality": "NG",
+    "club": "Lagos FC",
+    "position": "CAM",
+    "overall": 57,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 56,
+      "shooting": 56,
+      "passing": 62,
+      "defending": 28,
+      "dribbling": 62,
+      "physical": 46
+    }
+  },
+  {
+    "id": "p188",
+    "name": "Rui Magalhães",
+    "nationality": "PT",
+    "club": "Lisbon Lions",
+    "position": "GK",
+    "overall": 62,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 28,
+      "shooting": 25,
+      "passing": 48,
+      "defending": 66,
+      "dribbling": 26,
+      "physical": 64
+    }
+  },
+  {
+    "id": "p189",
+    "name": "Fabian Krause",
+    "nationality": "DE",
+    "club": "Munich Thunder",
+    "position": "CB",
+    "overall": 64,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 54,
+      "shooting": 32,
+      "passing": 52,
+      "defending": 68,
+      "dribbling": 44,
+      "physical": 68
+    }
+  },
+  {
+    "id": "p190",
+    "name": "Vincenzo Moretti",
+    "nationality": "IT",
+    "club": "Milan Rossa",
+    "position": "ST",
+    "overall": 62,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 70,
+      "shooting": 66,
+      "passing": 52,
+      "defending": 26,
+      "dribbling": 62,
+      "physical": 60
+    }
+  },
+  {
+    "id": "p191",
+    "name": "Ethan Reid",
+    "nationality": "EN",
+    "club": "London Athletic",
+    "position": "CDM",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 48,
+      "shooting": 36,
+      "passing": 52,
+      "defending": 60,
+      "dribbling": 42,
+      "physical": 58
+    }
+  },
+  {
+    "id": "p192",
+    "name": "Osman Demirci",
+    "nationality": "TR",
+    "club": "Istanbul Power",
+    "position": "CM",
+    "overall": 52,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 48,
+      "shooting": 46,
+      "passing": 56,
+      "defending": 48,
+      "dribbling": 52,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p193",
+    "name": "Tomás Pereira",
+    "nationality": "BR",
+    "club": "Rio Dynamo",
+    "position": "RW",
+    "overall": 54,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 66,
+      "shooting": 50,
+      "passing": 52,
+      "defending": 26,
+      "dribbling": 60,
+      "physical": 44
+    }
+  },
+  {
+    "id": "p194",
+    "name": "Noah Berglund",
+    "nationality": "DK",
+    "club": "Amsterdam Rangers",
+    "position": "GK",
+    "overall": 55,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 26,
+      "shooting": 25,
+      "passing": 42,
+      "defending": 58,
+      "dribbling": 25,
+      "physical": 56
+    }
+  },
+  {
+    "id": "p195",
+    "name": "Andrés Lozano",
+    "nationality": "CO",
+    "club": "Mexico City Jaguars",
+    "position": "LW",
+    "overall": 48,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 60,
+      "shooting": 44,
+      "passing": 46,
+      "defending": 25,
+      "dribbling": 54,
+      "physical": 40
+    }
+  },
+  {
+    "id": "p196",
+    "name": "Stefan Haupt",
+    "nationality": "CH",
+    "club": "Brussels Galaxy",
+    "position": "RB",
+    "overall": 48,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 56,
+      "shooting": 26,
+      "passing": 44,
+      "defending": 52,
+      "dribbling": 38,
+      "physical": 50
+    }
+  },
+  {
+    "id": "p197",
+    "name": "Peter Reynolds",
+    "nationality": "AU",
+    "club": "Sydney Wave",
+    "position": "CB",
+    "overall": 48,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 38,
+      "shooting": 25,
+      "passing": 36,
+      "defending": 54,
+      "dribbling": 30,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p198",
+    "name": "Cheikh Ndoye",
+    "nationality": "SN",
+    "club": "Dakar Stars",
+    "position": "ST",
+    "overall": 50,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 54,
+      "passing": 40,
+      "defending": 25,
+      "dribbling": 50,
+      "physical": 54
+    }
+  },
+  {
+    "id": "p199",
+    "name": "Luka Matić",
+    "nationality": "HR",
+    "club": "Barcelona Nova",
+    "position": "LB",
+    "overall": 49,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 58,
+      "shooting": 28,
+      "passing": 44,
+      "defending": 54,
+      "dribbling": 40,
+      "physical": 52
+    }
+  },
+  {
+    "id": "p200",
+    "name": "William Fraser",
+    "nationality": "CA",
+    "club": "Sydney Wave",
+    "position": "GK",
+    "overall": 49,
+    "rarity": "bronze",
+    "stats": {
+      "pace": 25,
+      "shooting": 25,
+      "passing": 36,
+      "defending": 54,
+      "dribbling": 25,
+      "physical": 52
+    }
+  }
+]
